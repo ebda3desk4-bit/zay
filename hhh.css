@@ -1,0 +1,138 @@
+*
+{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+a.navbar-brand
+{
+    font-size: 40px;
+    color: #59ab6e !important;
+}
+.carousel-item img
+{
+    width: 380px !important;
+}
+#carouselExampleIndicators
+{
+    width: 100%;
+    background-color: #efefef;
+    height: 90vh;
+    padding-left: 50px;
+    padding-right: 50px;
+}
+.flex
+{
+    display: flex !important;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 50px;
+}
+.hh
+{
+    width: 500px;
+}
+.hh h1
+{
+    color: #59ab6e !important;
+}
+.ahmed
+{
+    text-align: center;
+    padding-top: 50px;
+}
+.ahmed h1,.ahmed p
+{
+padding-left: 300px;
+padding-right: 300px
+}
+.aaa h1
+{
+    font-size: 20px;
+    text-align: center;
+}
+.yyy
+{
+    width: 350px;
+        display: flex;
+    justify-content:center;
+margin: auto;
+flex-direction: column;
+}
+button
+{
+    background-color: #59ab6e;
+    color: #efefef;
+    border: none;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+    text-align: center;
+}
+.fff h1
+{
+    text-align: center;
+}   
+.fff p
+{
+    text-align: center;
+}
+.fff
+{
+    width: 500px !important;
+    margin: auto;
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+.jjj h3
+{
+    font-size: 15px;
+    text-align:right;
+}
+ .ol
+{
+    background-color:#ddd;
+    
+}
+.jjj
+{
+    background-color: white;
+    
+}
+.footer
+{
+    background-color: black;
+    color: #efefef;
+margin-top: 50px;
+padding-top: 50px;
+padding-bottom: 50px;
+   
+}
+.ggg
+{
+    padding-top: 50px;
+   
+}
+input
+{
+    width: 300px;
+    padding-bottom: 10px;
+    padding-top: 10px;
+}
+@media(max-width:699px)
+{
+    .flex
+    {
+        flex-direction: column;
+    }
+    .carousel-item img
+{
+    width: 280px !important;
+}
+.ahmed h1,.ahmed p
+{
+padding-left: 100px;
+padding-right: 100px
+}
+}
